@@ -1,0 +1,28 @@
+CNN errors: 3337
+BiLSTM errors: 3454
+DistilBERT errors: 2260
+All error counts verified successfully!
+
+========== SHARED ERROR ANALYSIS ==========
+Only CNN incorrect: 1122
+Only BiLSTM incorrect: 1210
+Only DistilBERT incorrect: 762
+Only CNN and BiLSTM incorrect: 1050
+Only CNN and DistilBERT incorrect: 304
+Only BiLSTM and DistilBERT incorrect: 333
+All three models incorrect: 861
+All three models correct: 19358
+At least one model incorrect: 5642
+
+========== DISTILBERT ERROR RECOVERY ==========
+CNN errors correctly classified by DistilBERT: 2172
+CNN error recovery rate: 65.09%
+BiLSTM errors correctly classified by DistilBERT: 2260
+BiLSTM error recovery rate: 65.43%
+Errors shared by CNN and BiLSTM: 1911
+Shared CNN and BiLSTM errors corrected by DistilBERT: 1050
+
+========== VERIFICATION ==========
+Total accounted reviews: 25000
+All error categories verified successfully!
+Comparative error analysis completed!

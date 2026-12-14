@@ -1,0 +1,192 @@
+
+======================================================================
+RANDOM FALSE POSITIVES
+======================================================================
+
+Review index: 22494
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 99.17%
+Review length: 53 tokens
+Truncated: False
+
+Original review:
+The opening credits are pure poetry and I have watched it several times. It had a corny 20's adventure feel to it. Of course Kathy is gorgeous, but that voice! Did she realize this was a talkie. One word--voice coach. Great film for chronic insomnia (along with a bottle of scotch).
+----------------------------------------------------------------------
+
+Review index: 18246
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 83.04%
+Review length: 149 tokens
+Truncated: False
+
+Original review:
+Early 1950s Sci-Fi directed by Lesley Selander. Special effects of course are very primitive, but pretty good in comparison to what else was out there then. Drive-in Movie double feature fare; still interesting enough to watch. Two leading men, Arthur Franz the brilliant young scientist Dr. Jim Barker and straight talking and earthy newspaper reporter Steve Abbot(Cameron Mitchell)are joined on a manned flight to Mars by Carol Stafford(Virgina Huston)another scientist and two other space experts(Richard Gaines and John Litel). Upon landing on the Red Planet, the space travelers encounter inhabitants that appear friendly and mentally advanced. In actuality, the Martians are led by Ikron(Morris Ankrum), who has the idea of conquering Earth to vitalize their civilization. There is a beautiful Martian(Maruerite Chapman)that Dr. Barker intends to take back on the return trip. She is the movie's redeemable element.
+----------------------------------------------------------------------
+
+Review index: 20969
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 75.62%
+Review length: 210 tokens
+Truncated: False
+
+Original review:
+This was something I had been looking forward to seeing. The Ultimate Avengers movies had both exceeded my expectations and since Iron Man has been one of my favorite Marvel characters I thought that this same production team would be able to do some really great stuff with an Iron Man solo title. But the final film was unsatisfying. I wasn't expecting them to spend most of the movie paying tribute to Iron Man gray armor. The red and gold armor is seen for maybe ten or so minutes all together. Not a major complaint but not what I expected from the ads and box. The worse thing however was the story, the acting and the cell-shaded CGI animation for the monsters and Iron Man armor that was not convincing. It didn't blend in well with the cell animation at all. Even on it's own it seem stick-like and lifeless. Tony Stark's character arc, as incredibly slow as it takes, is so forced and unconvincing. I wanted to see this movie because I love Iron Man but after forcing myself through the film I wondered if they couldn't have come up with something that had been as good as the Ultimate Avengers movies.
+----------------------------------------------------------------------
+
+Review index: 13834
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 90.67%
+Review length: 180 tokens
+Truncated: False
+
+Original review:
+I went out of my way to get this film, and was fortunate to get it on VHS. Being a big Gloria Grahame fan, it was an excellent addition to my collection. Other than that, I really cannot say a lot to recommend this picture. The plot is predictable (and weak) and the only interesting aspect of the film is watching Sterling Hayden get into deeper trouble with his own department. Ms. Grahame is always fun to watch (if you like her, as I do), but the dubbing of her singing hurts this picture a lot. She works in a dive, so let her use her own voice. It can only lend to the atmosphere. I must agree with an earlier reviewer; the ending borrows heavily from THE BIG HEAT. To the point of detracting from the ending. I have seen worse films with Ms. Grahame (MACAO), but I will never pass the opportunity to see her on screen. If you are having a movie night and looking for a second feature film, this is your movie. Enjoy the picture.
+----------------------------------------------------------------------
+
+Review index: 18103
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 98.41%
+Review length: 275 tokens
+Truncated: True
+
+Original review:
+I went to see this 3 nights ago here in Cork, Ireland. It was the world premiere of it, in the tiny cinema in the Triskel Arts Centre as part of the Cork Film Festival.<br /><br />I found "Strange Fruit" to be an excellent movie. It is a bit rough around the edges, but for a low-budget movie that is to be expected! In general the acting (particularly from the main lead Kent Faulcon) is wonderful, the cinematography and direction excellent, and the script hugely entertaining and thought-provoking, with some nice set-ups and witty dialogue.<br /><br />The ending was a bit sudden, with no conclusion given to characters and events once the finale came to its gripping end ... but perhaps that's what the filmmakers were going for? It certainly did make the movie more unsettling. I did like the fact that the main character never came to terms with his mother on screen: it leaves you wondering whether or not he ever will, as in real-life sometimes these things are never settled. This was a good choice, to leave it unresolved rather than sentimentally wrapping it up!<br /><br />Taut and suspenseful throughout, "Strange Fruit" is a hugely ambitious debut and I have high hopes for what the writer/director Kyle Schickner will unleash next. He - and his colleagues - are a talent worth watching.<br /><br />I hope "Strange Fruit" gets a wider release soon, as more people deserve to see this movie, an above-average thriller with some original and insightful twists on homophobia and racism in America's Deep South.<br /><br />Highly Recommended: 7/10
+----------------------------------------------------------------------
+
+======================================================================
+RANDOM FALSE NEGATIVES
+======================================================================
+
+Review index: 12259
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 95.36%
+Review length: 89 tokens
+Truncated: False
+
+Original review:
+What is he supposed to be? He was a kid in the past,... and the future? This movie had a lot of problems. Is he a ghost, or just a strong kid. Man,... what a piece of crap. I'm still confused. Also, is he supposed to be an abortion? Strange. Very strange. This movie will mess with your mind,... and it's not very scary,... just confusing. Why was he,... Where did,... What was the,... oh, who cares,... Milo isn't worth it,...<br /><br />My score: 10
+----------------------------------------------------------------------
+
+Review index: 1411
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 50.72%
+Review length: 161 tokens
+Truncated: False
+
+Original review:
+Thank God for the Internet Movie Database!!! When I first got this movie I watched it every night just before before bed and was getting something different out of it every time. But no matter how I sliced it, it came up disturbing. The black and white and all the twitching really freaked me. You stare at the screen unsure of what you are looking at, and just when you think you got it, it becomes clear and it's something completely different. The imagery is VERY disturbing, twitching and straight razors do not sit well with me in any movie. Still everytime I watched it, I was interpreting it somewhat differently (there is no dialogue, ya know), so I decided to check the IMdB for the plot summary. Boy that throws me for a loop, I had no idea that was supposed to be God. Now I'm going to watch it with this in mind and see what happens....
+----------------------------------------------------------------------
+
+Review index: 6690
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 80.93%
+Review length: 273 tokens
+Truncated: True
+
+Original review:
+SPOILERS <br /><br />As you may know, I have been commenting on a lot of silent short films in the past months. Now, I have no idea why I am commenting on Steamboat Willie, I guess I was just desperate to comment on anything, so I watched this, and now I am commenting on it. This, or course, is one of the very first cartoons, and I believe it is not the first cartoon with sound. <br /><br />Here is the plot. Mickey Mouse is driving a steamboat when Pete throws him off and he drives it. When they stop for cargo Minnie Mouse tried to get on but failed miserably. Mickey gets her up by a crane. Then a goat eats her sheet of paper with Turkey in the Straw on it. They use the goat to make the song. When I say that I mean that they used the goat as a Victrola. Mickey plays the animals on the steamboat for instruments to the song. Then an angry Pete throws Mickey in a potato room and Mickey is forced to peel potatoes for the rest of the day.<br /><br />Overall, this is yet another groundbreaking silent short film. I mean, this is the third Mickey Mouse cartoon. Yes, the third. Also, this is not the first cartoon with sound. I believe there were two more before this one. Either way, this film is really, really groundbreaking. Mikcey was also more violent than he is mow. I mean, he throws a potato at a bird and may have brutally slaughtered it. <br /><br />9/10<br /><br />Recommended Films: Plane Crazy.
+----------------------------------------------------------------------
+
+Review index: 9583
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 97.07%
+Review length: 448 tokens
+Truncated: True
+
+Original review:
+I originally posted the first user comment on this movie,and claimed it was crap and it didnt make sense.I DIDNT MAKE SENSE. Campfire tales is a thoroughly enjoying film (now that im 2 years older and watched it last night).The actors were famous but not TOO famous. The acting itself was more than acceptable,it was rather good.I will rate the movie per segment of films.<br /><br />1)The black and white scene (A.K.A-"The Hook") This one was rather pointless,it looked good,but didnt hold much grip at all,the only disappointing one,i dont think it was even included as a segment.Here is the scare-o-meter.<br /><br />------(Poor)<br /><br />2)The R.V Story (honeymooners stuck in woods) Possibly the most entertaining of all tales,the acting was good in this one too,dissapointing bout the typical caravan sex scenes.Yet it was intruiging,you think "WHo was knocking on that door".It had suspense,and not too gory.Liked this one<br /><br />--------------------------(Very Good)<br /><br />3)Internet Chat Tale (Little Girl Meets Psycho) This was a smart addition,gore left at a minimal,frights left at EXTREME.Although dull at times,the last few minutes were most entertaining,dont get me wrong it was still fun to watch.Real creepy,and could happen to anybody,so watch who youre talking to.<br /><br />---------------------------(Very Good)<br /><br />4)Ghost Tale (Man kisses ghost)?? Not the best,it wasnt too atmospheric for a ghost tale.This one was strange,the aspects were rather good,playing music and the screaming,but everything was too real to be ghastly,although it was good,it was quiet bloody,and could have been better with that idea.<br /><br />-------------(Acceptable)<br /><br />5)The Ending (the 4 lost teenagers) These are the 2 attractive gals and guys telling the tales through-out the film.The best thing about the film is definantley the ending,it set a great impression,the ending was totally un-expected.Watch it,it was so well done,the realism was spectacular.<br /><br />-----------------------------------(TOP NOTCH)<br /><br />6)THE FILM OVERALL Campfire tales was more than i used to take it for,i actually like it so much now im buying it on video,cause its a truly entertaining horror movie forget the trash you see these days,like many,im dissapointed that this didnt really go nowhere,it was straight to video,to me it was better than all the hype "horror" you see these days. Overall for Campfire Tales<br /><br />----------------------------- (Very Good)<br /><br />8 out of 10
+----------------------------------------------------------------------
+
+Review index: 9215
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 52.29%
+Review length: 128 tokens
+Truncated: False
+
+Original review:
+Meatballs works its way into conversations, like no other movie. Especially during Summer. Whether it's the song about the CITs (Counselors In Training) or the cut-downs or the inspirational Rudy the Rabbit or It Just Doesn't Matter speech...it pops up! Poor Mickey/Morty, who knows where he'd wake up next!?! Such a great snapshot of the seventies and a cultural icon for my generation of those who understand that non-PC is really funny, no matter who you are! Wheels and Spaz are favorites, as is the hot dog eating contest with the famous line "what..? no mustard?" Oh, how many times I've reiterated that line and been the only one laughing! Thank you to the writers, actors and directors! Applause, applause!
+----------------------------------------------------------------------
+
+======================================================================
+HIGH-CONFIDENCE FALSE POSITIVES
+======================================================================
+
+Review index: 18557
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 99.98%
+Review length: 61 tokens
+Truncated: False
+
+Original review:
+This is definitely one of the best Kung fu movies in the history of Cinema. The screenplay is really well done (which is not often the case for this type of movies) and you can see that Chuck (in one of his first role)is a great actor. The final fight with the sherif deputy in the bullring is a masterpiece!
+----------------------------------------------------------------------
+
+Review index: 21918
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 99.93%
+Review length: 151 tokens
+Truncated: False
+
+Original review:
+If Daphne Du Maurier had set REBECCA in 1950s San Francisco, it might very well resemble this uptight, highly unusual noir from Robert Wise. Valentina Cortese plays a concentration camp survivor who steals the identity of a dead woman and insinuates herself into the life of Richard Basehart (who happens also to be the guardian of the dead woman's son)...it's absurd and over-the-top but also topflight entertainment. Cortese is terrific, slowly falling apart as she realizes the mistake she's made. Basehart is fine if a bit bland...although the lighting toward the end makes him appear very menacing. Fay Baker makes a very good Mrs. Danvers-like caretaker. Wise is a fine director and he keeps things moving at a pretty brisk clip. He also stages a now classic out of control car crash with Cortese (or at least a stunt Cortese) at the wheel.
+----------------------------------------------------------------------
+
+Review index: 19558
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 99.89%
+Review length: 134 tokens
+Truncated: False
+
+Original review:
+This was a very nice concert by the one and only MJ. The choreography was excellent and the costumes were decent. The vocals were okay. i have to admit that his vocals were crap on Human Nature and Billie Jean. You couldn't hear him half the time. The other songs make up for the singing. The Highlights of the show are: Jam Smooth Criminal I Just Can't Stop Loving You She's Out Of My Life Thriller Billie Jean (The Dancing Not The Singing) Black or White Man in the Mirror The concert was almost perfect. If it was anybody but Mj it would have been a 9. It is a must see. I wish I was born then so I could have gotten a ticket to the best concert of 1992.
+----------------------------------------------------------------------
+
+======================================================================
+HIGH-CONFIDENCE FALSE NEGATIVES
+======================================================================
+
+Review index: 7770
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 99.99%
+Review length: 137 tokens
+Truncated: False
+
+Original review:
+Right, here we go, you have probably read in previous reviews on this film that it is awful, badly acted, avoid at all costs. Well i suppose in some ways this is true, it is fair to say that you couldn't write a spoiler in this comment as there is no plot to spoil. However, there is a fine line between plain awful and absolutely hilarious and believe me this film is the latter. The acting is so bad, the plot so non existent and the ending so completely baffling it will have you laughing the whole way through. There are scenes in this film that take comedy to a new level. Do not expect an Oscar winner but believe me for the small price you will pay for this disaster, it is worth every penny.
+----------------------------------------------------------------------
+
+Review index: 10092
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 99.98%
+Review length: 724 tokens
+Truncated: True
+
+Original review:
+Forget everything that you have ever read about the Mallachi Brothers' straight-to-video release "Snakes on a Train," especially if it was a negative review. This movie is way more fun than the movie that it obviously rips off: "Snakes on a Plane." Frankly, I am surprised that more people aren't rhapsodizing about this low-budget Asylum Release. Instead, most reviews that I've read have nothing kind or critically worthwhile to say except the usual stupid herd mentality idiocy, such as the acting was amateurish, the action didn't numerically live up to the advertising, and the entire thing amounted to a hideous waste of time. Of course, it doesn't help that the title is a tip-off to the obvious rip-off nature of this film. Actually, I felt that "Snakes on a Train" surpassed "Snakes on a Plane" for a number of reasons.<br /><br />First, the producers used real, genuine snakes until the last fifteen minutes when they substituted either giant fake snake heads or computer generated a super-giant snake that consumed an entire Amtrak like train. How many movies have a snake gobble a train? As a result, "Snakes on a Train" ranks as the first movie to scale that height.<br /><br />Second, this low-budget movie employs some grisly gross-out effects. The woman who coughs up baby snakes--real ones--was fantastic! The special effects of her forearms getting tore up later in the movie were visually enticing! Also, you get to see a little white girl get eaten alive by a snake. She was as cute as she could be, no more than 10 years old or thereabouts, and she died screaming all the way as nasty olé giant mister snake head swallows her. Not only kids in jeopardy but kid eaten! This is exactly the kind of graphic material that you won't find in 99 % of all theatrical Hollywood releases. Of course, she wasn't eaten by a real snake, but it's the subversive thought that counts.<br /><br />Third, it is one of those cursed upon movies where Alma (Julia Ruiz of "That Guy"), the chief female character--no heroine--has a curse placed on her by her parents because she didn't marry the man that they recommended. As a result, she is filled with snakes, coughs up quantities of green radiator fluid slop then chucks up a baby snake. Imagine Medusa, the mythical characters that had snakes for hair, only with the snakes in her belly. Her psycho-shaman type boyfriend collects all the snakes that come out of her because they are heading to L.A. on a train to see a relative of his who can put all the snakes back inside of her and return her to normal. Talk about a whacked out character performing stomach churning routines. Prepare yourself for lots of slime, blood, and gore. <br /><br />Fourth, the train had only about twenty or so passengers, not hundreds. Nevertheless, it looked like the Mallachi Brothers filmed this above-average horror flick on-board a real train with real snakes and they played up the swaying motion of the train on the tracks.<br /><br />Fifth, the snakes slither around for the first hour, quietly infiltrating the train before they turn weird and attack everybody. In other words, it's suspense, suspense, suspense, before people start dying from snake bites.<br /><br />Up until the last five minutes when the snake grows bigger than the runaway train and swallows it, "Snakes on a Train" is warped, wonderful, and way-out. It doesn't have the Attention Deficit editing of a big league Hollywood movie. It's a fantasy about an unfortunate Hispanic women victimized because of her feminist, at-odds-with-society attitude. <br /><br />Altogether, you've got gory fantasy type stuff; suspenseful snakes slithering around the train, and am over-the-top gigantic snake at the end. Incidentally, they get on board the train because a bunch of other Mexicans have bribed a train employee and the Mexicans on board think that the girl is so cute that they let her and her boyfriend on free.<br /><br />I think it's better than "Snakes on a Plane" if you want a tough, little, independently produced horror movie.
+----------------------------------------------------------------------
+
+Review index: 779
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 99.96%
+Review length: 68 tokens
+Truncated: False
+
+Original review:
+Sam Firstenberg's "Ninja 3:The Domination" mixes martial arts with "The Exorcist" like horror.The horror elements thrown on screen are simply laughable,but the film works as a mindless action/martial arts flick.The fight scenes are well-choreographed and exciting,and the film is never boring.So forget stupid dialogue,lame acting and annoying soundtrack-grab some beer and check this one out!Highly recommended!
+----------------------------------------------------------------------

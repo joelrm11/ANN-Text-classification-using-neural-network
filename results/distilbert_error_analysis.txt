@@ -1,0 +1,99 @@
+Using device: cuda
+
+Loading official IMDB test data...
+Test reviews: 25000
+Sequence length: 256
+Test batches: 6250
+
+Loading original test reviews...
+Original review counts and labels match!
+Maximum sequence length: 256
+Special tokens: 2
+
+Verifying DistilBERT tokenization...
+All DistilBERT test reviews match!
+Original review lengths calculated successfully!
+
+Loading best DistilBERT checkpoint...
+Best checkpoint loaded successfully!
+
+Starting final DistilBERT evaluation...
+
+
+DistilBERT predictions saved successfully!
+
+========== FINAL DISTILBERT TEST RESULTS ==========
+Accuracy:  0.9096 (90.96%)
+Precision: 0.9000 (90.00%)
+Recall:    0.9216 (92.16%)
+F1-score:  0.9107 (91.07%)
+
+Confusion Matrix:
+[[11220  1280]
+ [  980 11520]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative     0.9197    0.8976    0.9085     12500
+    Positive     0.9000    0.9216    0.9107     12500
+
+    accuracy                         0.9096     25000
+   macro avg     0.9098    0.9096    0.9096     25000
+weighted avg     0.9098    0.9096    0.9096     25000
+
+
+Evaluation time: 29.69 minutes
+
+Final DistilBERT evaluation completed!
+
+========== DistilBERT ERROR ANALYSIS ==========
+All review labels and predictions are aligned!
+
+========== MISCLASSIFICATION SUMMARY ==========
+Total test reviews: 25000
+Correct predictions: 22740
+Incorrect predictions: 2260
+False positives: 1280
+False negatives: 980
+Overall error rate: 9.04%
+
+========== TRUNCATION ERROR ANALYSIS ==========
+
+Untruncated reviews:
+Total reviews: 14160
+Incorrect predictions: 946
+Error rate: 6.68%
+Accuracy: 93.32%
+
+Truncated reviews:
+Total reviews: 10840
+Incorrect predictions: 1314
+Error rate: 12.12%
+Accuracy: 87.88%
+
+========== REVIEW LENGTH COMPARISON ==========
+Mean length of correctly classified reviews: 298.56
+Mean length of incorrectly classified reviews: 389.43
+
+Misclassified reviews exported to: results\distilbert_misclassified_reviews.csv
+
+Selected error examples saved to: results\distilbert_error_examples.txt
+
+DistilBERT error analysis completed successfully!
+
+========== COMMON REVIEW LENGTH ANALYSIS ==========
+
+Reviews with 256 or fewer regex tokens:
+Total reviews: 17626
+Incorrect predictions: 1232
+Error rate: 6.99%
+Accuracy: 93.01%
+
+Reviews exceeding 256 regex tokens:
+Total reviews: 7374
+Incorrect predictions: 1028
+Error rate: 13.94%
+Accuracy: 86.06%
+
+All DistilBERT analyses completed successfully!

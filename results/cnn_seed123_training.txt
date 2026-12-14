@@ -1,0 +1,38 @@
+Using device: cuda
+
+Loading fair experiment dataset...
+Training reviews: 20000
+Validation reviews: 5000
+Sequence length: 256
+
+CNN model created successfully!
+Total parameters: 2154369
+
+Starting fair CNN training...
+
+Epoch [1/15] Train Loss: 0.6379 Train Accuracy: 0.6401 Validation Loss: 0.4862 Validation Accuracy: 0.7700
+  Best model saved!
+Epoch [2/15] Train Loss: 0.4941 Train Accuracy: 0.7557 Validation Loss: 0.4411 Validation Accuracy: 0.7852
+  Best model saved!
+Epoch [3/15] Train Loss: 0.4139 Train Accuracy: 0.8082 Validation Loss: 0.3973 Validation Accuracy: 0.8138
+  Best model saved!
+Epoch [4/15] Train Loss: 0.3533 Train Accuracy: 0.8433 Validation Loss: 0.3565 Validation Accuracy: 0.8436
+  Best model saved!
+Epoch [5/15] Train Loss: 0.3074 Train Accuracy: 0.8691 Validation Loss: 0.3335 Validation Accuracy: 0.8528
+  Best model saved!
+Epoch [6/15] Train Loss: 0.2556 Train Accuracy: 0.8949 Validation Loss: 0.3228 Validation Accuracy: 0.8662
+  Best model saved!
+Epoch [7/15] Train Loss: 0.2065 Train Accuracy: 0.9160 Validation Loss: 0.3367 Validation Accuracy: 0.8592
+  No improvement: 1/3
+Epoch [8/15] Train Loss: 0.1728 Train Accuracy: 0.9327 Validation Loss: 0.3416 Validation Accuracy: 0.8662
+  No improvement: 2/3
+Epoch [9/15] Train Loss: 0.1383 Train Accuracy: 0.9448 Validation Loss: 0.3540 Validation Accuracy: 0.8658
+  No improvement: 3/3
+
+Early stopping triggered.
+
+CNN training completed!
+Best validation accuracy: 0.8662
+Best model saved to: data\fair_experiment\cnn_seed123_best.pth
+Total training time: 1.64 minutes
+Total training time: 0.03 hours

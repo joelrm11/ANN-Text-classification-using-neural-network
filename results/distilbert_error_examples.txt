@@ -1,0 +1,192 @@
+
+======================================================================
+RANDOM FALSE POSITIVES
+======================================================================
+
+Review index: 22522
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 98.00%
+Review length: 387 tokens
+Truncated: True
+
+Original review:
+In 1970, feminists invaded the 'Miss World' beauty contest in London and brought the occasion to a halt by pelting the stage with flour and eggs. Why? Because, rightly or wrongly, they felt the event to be demeaning and degrading to women. I offer no criticism of their actions. Its a free world we live in. What I want to know is: why don't their modern-day equivalents invade the studios where shows such as this are made and do likewise? <br /><br />'Sex & The City' is all about four self-absorbed women from New York: Carrie is a slave to fashion who turns into a pussycat when a man so much as claps eyes on her, Charlotte yearns to find the perfect man ( they don't exist, love ) so she can use sex to ensnare the poor devil, lawyer Miranda scares men away by wittering nonsense like 'out of touch with my emotions', and lastly we have Samantha, the living embodiment of the old Martini ad 'anytime, anyplace, anywhere'. Feminists hold up these characters - particularly Samantha - as a shining example of modern-day womanhood. Well, if shouting rude words in busy restaurants is progress, I think the feminists should take a long hard look at themselves and what they're supposed to represent.<br /><br />Had 'Sex & The City' been the creation of a man, it would have been pulled from the airwaves for being sexist. Instead, like 'Charlie's Angels' before it, it has conned supposedly intelligent women into thinking it has acted as a positive force for good. There's something very clinical and cold-blooded about the show. 'The Benny Hill Show' was sexist too, but at least it was funny.
+----------------------------------------------------------------------
+
+Review index: 18557
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 99.83%
+Review length: 73 tokens
+Truncated: False
+
+Original review:
+This is definitely one of the best Kung fu movies in the history of Cinema. The screenplay is really well done (which is not often the case for this type of movies) and you can see that Chuck (in one of his first role)is a great actor. The final fight with the sherif deputy in the bullring is a masterpiece!
+----------------------------------------------------------------------
+
+Review index: 21307
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 99.06%
+Review length: 1154 tokens
+Truncated: True
+
+Original review:
+Ordinarily, I wouldn't waste the time on reviewing a film like "Human Pork Chop" (the 2001 version, not to be confused with the earlier film of the same title, which is probably better known in the West as "The Untold Story"), but since the reviews already here are quite vague as to what it actually consists of, I figured I'd best post something more detailed, so as no one actually gets tempted (as I was) into buying it because of the film's mystique. I honestly would just say STAY AWAY.<br /><br />**** MAJOR SPOILERS are contained below ****<br /><br />"Human Pork Chop", I was expecting to be like a Chinese interpretation of the popular Japanese "Guinea Pig" films. Anyone who's watched enough of that series can see where its makers are coming from. There's a strong sense of humour running throughout it - you can't watch the ludicrous "He Never Dies" without laughing and "The Making of Guinea Pig" is a fabulous turning of the whole thing on its head, proving it was just made, with some glee, by fairly good natured gorehounds. All the GP films have a punk rock, DIY, shot-on-video aesthetic, occasional flashes of genuine artistry ("Mermaid in a Manhole"), an angry political agenda and a warped, deranged zeal that sets them in a league of their own.<br /><br />"Human Pork Chop" has none of the above.<br /><br />It's shot on 35mm film (with disarmingly good production values), it's 90 gruelling minutes long and it's utterly devoid of anything redeeming. The plot tells, in flashback at a police interviewing of the suspects, of the systematic torture, death and eventual dismemberment of Grace, a heroin-addicted streetwalker who is kidnapped and brutalised by her pimp and his henchmen when she steals money from him.<br /><br />Despite its fleeting attempts at being a morality play, the film possesses a detached, inhumane feel to it and one can't help but dwell on the mindsets of those behind it. Although it half-heartedly paints Grace as an innocent victim, the mean-spirited nature of its screenplay and the protagonist's constant, vicious dialogue veers towards a shocking, utterly unwelcome "she deserves it!" point of view which makes the whole thing almost impossible to watch. Far more time is spent detailing Grace's degradation and when her captors are eventually deemed guilty and jailed, it seems like a hurried afterthought on behalf of the writers who've long since stopped caring less.<br /><br />What makes it boggling as to why anyone would want to watch such a film is that even the kind of people who do REALLY get off on mindless sex and violence in the movies would be severely missing out. The torture is just a continuous stream of kickings, slappings, verbal abuse, psychological abuse and then increasingly bizarre displays of power on behalf of the captors use Grace's heroin addiction to make her do their bidding. And when I say that, don't get me wrong, incidentally. Unlike "Guinea Pig" with it's frequent barrage of nudity that gives an almost teenage feel of mock-titillation to the proceedings in spite of the ultraviolence, "Human Pork Chop" has no such sexual overtones. There isn't any actual nudity in the film and the violence is performed purely out of malice by the odious protagonists (who early in the film are seen stuffing a dog into a bag and banging it against a brick wall - don't worry, not real, just a cheap special effect!).<br /><br />The only actual bloodshed in the film is towards the end when they dismember Grace's body and boil the bones, all very poor special FX (nowhere near "Guinea Pig" level) and, by that stage, you'll probably be already feeling too miserable and sick to even care what's going on.<br /><br />The film is depressingly bleak and uncompromising along a similar line to Buddy Giovinazzo's "Combat Shock" and I guess could even be compared, at a push. Both movies deal with the gradual physical decline of an individual who exists in a nightmarish environment devoid of any social or morally redeemable characters and both movies 'climax' in a particularly visceral manner with the individual's inevitable, inescapable doom.<br /><br />In fairness, neither 'glamourises' it's violence (whereas "Guinea Pig" could easily be accused of this) but one can't help but wonder where the place is for a film like this. It fails to many any real points in its frank presentation of such brutality and with a leaden-pace, a virtually non-existent plot line and the aforementioned lack of any entertainment value, I just can't understand what would encourage anyone to watch something like this. I only made it to the end, purely for the purpose of being able to review it fairly... which I hope I've now done.<br /><br />Overall Score: 0 of of 10. Welcome to the bottom of the barrel.
+----------------------------------------------------------------------
+
+Review index: 13872
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 97.69%
+Review length: 236 tokens
+Truncated: False
+
+Original review:
+So when Bob and Marion Boxletter see a guy at a hotel, Marion believes it is her long lost brother Brian, but when she approaches him he appears to be someone else just with the exact same face. Marion manages to get his fingerprints and takes it to the police and when the identity is confirmed that it was in fact her brother Brian she and Bob leave for New York after tracing his whereabouts. They get a hold of Brian, but still he doesn't know what they are talking about, but all the couple really want to know is where Brian has their 8 maybe 9 year old son Joey... and even when they see Joey he doesn't know them either. The plot thickens and they find themselves one day thinking that they are someone else as well. Experiments made out on people only to make the perfect assassins yet the question of why they would bother putting Bob and Marion in the same building as each other is beyond me. Personally Gregory Harrison played his 2 parts great, but I have no clue what was wrong with the other actors, they seemed bored and lost. 3 out of 10, a little suspense yes but that's it.
+----------------------------------------------------------------------
+
+Review index: 18488
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 98.96%
+Review length: 443 tokens
+Truncated: True
+
+Original review:
+Recension: Angels & Demons<br /><br />The movie is directed by Ron Howard. He has had also made famous movies like The Da Vinci Code & Cinderella Men. He directed also the famous TV-series 24. The most famous actors are Tom Hanks(The Da Vinci Code,The Green Mile, Forrest Gump,) & Ewan McGregor(Cassandra's Dream, Moulin Rouge, Star Wars: The Phantom Menace,).<br /><br />In the begin I was shocked because they changed the beginning from the movie so big. Because they changed the father of Vittoria Vettra(Ayelet Zurer) in someone else, Silvano Bentivoglio(Camren Argenziano). Another Change is that Robert Langdon(Tom Hanks) never goes to the CERN. It was nice that they could film on location in the CERN.<br /><br />Then movie goes on, They are spectacular car races in Rome. An I also like the part in Chirstian Archives very much when they destroy the work of Galileo, it was funny. It was also funny that they where locked in the archives the second time they get in, Robert Langdon destroyed half of the archives and when they bust out, the electricity get on<br /><br />I found It very stupid that Robert Langdon not went in the helicopter, but that the Camerlengo(Ewan McGregor) gets in alone, another detail is that in the movie the Camerlengo is an adopted son from the pope. In the book He is the real Son of the pope.<br /><br />When I should give the best acting performance then I should say Pierfrancesco Favino who plays inspector Olivetti. The worst acting was from the assassin, who was played by Nikolaj Lie Kaas, I think he was underachieving, because in Adams Apples he played Faboulous.<br /><br />I think the whole movie is underachieving because director Ron Howard made some many stupid changes. I would rate the movie by 4/10.
+----------------------------------------------------------------------
+
+======================================================================
+RANDOM FALSE NEGATIVES
+======================================================================
+
+Review index: 12303
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 99.51%
+Review length: 1102 tokens
+Truncated: True
+
+Original review:
+I don't know how I would feel if I lived in USA. I would watch some preview scenes, advertisements, I would know, Sidney Pollack directed it, Harrison Ford and Kristin Scott Thomas starring in. I would watch this film as soon as possible without reading any bad review. Would I be disappointment?<br /><br />I read a lot of review which is said how bad this film was: This is boring, long film without passion emotions and it is not interesting. Harrison is wooden, cold. The sublots should be cut. Too serious, particularly for Harrison Ford. I am interested in the subject, and I like Harrison Ford in the films which are not actions. I like Sidney Pollack and Kristin Scott Thomas too. So reading the reviews on IMDB website then in other sites then in February in the Hungarian movie magazines I was wonder and wonder what the film was. Anyway there are films, directors, stars what/who I want to see despite any reviews.<br /><br />I can understand people who thinks this film is boring and cold and has got not any passion, but I feel different. It is true I liked Sliding Doors, The Forbidden Woman (this is a French film, I don't know what its title in English, or in French). Basic of these films is development of a love.<br /><br />I think Random Heart is a nice and interesting film in its own way.<br /><br />It may be true that the sublots -the congress election and the cop's investigation after a corrupt policeman- are not written well, are not worked out in details but add something to the leading woman and man character.After his wife's death and betrayal emotion, angry of Dutch comes to the surface during his work. He will be suspicious and almost lost his best friend (then the woman too). The film shows two ways to survive the tragedy: our wife/husband's death and cheating. One of them is the woman's: this is tragedy, but the life is continuing. She doesn't want to mourn forever. What she wants to know-what her husband's lover-the cop's wife- thought about her she will not learn never. She is forced to behave in this way. The elections are comes, and anything about his husband may become scandal. She wants her daughter not to be disappointment with her father. The man is a cop.He suffering from the fact he lived in lies. He wants to know -maybe every men would want to know in this situation-when his wife started to cheat him. How long had she got lover?. He needs the woman's help but she doesn't want, but the guy is stubborn and steady/persistent. The woman can't stand him because he always steps into her life and she cannot forget. Their relationship is tense at the beginning then slowly developments a type of silent sympathy which is prefer an alliance against the outside world, the tragedy. (I said it in spite of that they made love in bed) However the cop, can't stop with investigation, can't stop close and can't allow the woman close to him but he starts the "love", and the woman wants their relationship to continue. But it can't. The woman realizes it. The end is a bit sad, but logic, and nice at the same time.<br /><br />It was pleasant for me to see again Peter Coyote-I like this man's face- Sidney Pollack. I hardly knew Bonnie Hunt but she was good.<br /><br />I think Harrison Ford did an okay job. His eardrop is unusual but at the beginning then finally I believed that the woman liked being at his company in spite of his temperament. It was pity he had not got any joke. But Ford has got a good sense of humour. A reviewer noticed (in Hungary): "Ford is charismatic against his haircut and ear drop and we are waiting for his presence and would like him to smile at us and make an ironic notice. But Dr Jones is not smiling at us".. But he smiles at the end and it is soooo good. With the rest I agree. I very like him in this role- He is good in acting of this a bit rough, cool but somewhere in his soul smart cop.. The character of Kristin Scott Thomas is a woman who is determined, self confident, but she is closed inside a ivory tower and she keeps aloof from her emotions. But she is a really woman who become indecisive and find support on the cop.The two cool, reserved- people find each other.<br /><br />Maybe the script is not good. It is full of common, banal sentence, but there are some humorous sentences from the woman and movement particularly from the man. It is a good film but not for everybody, not for the general big audience. I watched the females under 18 and males above 45 liked this film better. About the latter, maybe Sidney Pollack made this film for his age-group which doesn't go to multiplex. Anyway I advice the people who like energetic plots with action scenes, who like only Ford's action films miss this movie.
+----------------------------------------------------------------------
+
+Review index: 1340
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 88.39%
+Review length: 297 tokens
+Truncated: True
+
+Original review:
+When you're watching Distant you know you're not watching a French movie, there's little sex and it's mostly elliptical and people don't talk that much here, there are a few lines scattered here and there and a couple of important conversations, just to let you make sense of what's going on. It doesn't look American either, there aren't any car chases or shoot-outs or violence, unless you consider the killing of a mouse an act of blood or the daily tension of getting by a subdued catastrophe. At times, the relatively long-held medium-distance shots may remind you of 'contemplative' Asian cinema, but just reminds you, the director doesn't push things to the radical minimalism of some Taiwanese filmmakers but then again, this is not a Taiwanese movie, it's a Turkish movie. I don't know what that means, I don't even know if that's supposed to mean something.<br /><br />The movie doesn't have a plot proper and yet, those few lines, those somewhat long-held shots and that often mitigated tension gradually build a sense of something happening, a sense of 'plot', for lack of a better word, that grows on you. By the end of the movie you may get the feeling you're going to miss those two cousins who have many things in common but are worlds apart.
+----------------------------------------------------------------------
+
+Review index: 6807
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 50.50%
+Review length: 437 tokens
+Truncated: True
+
+Original review:
+There I was on vacation when my host suggested we take in this B-Movie festival in Breda. I was resistant, as I hadn't gone on the trip to sit in a movie theater, but I've got to admit that I don't regret a second of this one (especially with Stephen Malkmus' contribution). It probably helped that I had no idea what to expect.<br /><br />SEA OF DUST starts out like a typical costume drama. We've got a young medical student going to help a doctor whose town is being destroyed by a crazy plague (which somehow involves exploding heads). On the way, he stops to visit his fiancé and gets thrown off the property by her father. Traveling on, he finds a girl lying on the road, another plague victim, and takes her along to the doctor's. Yawn, I thought. It all seemed pretty predicable.<br /><br />And then everything went crazy and it suddenly turned into a completely different film. Tom Savini shows up looking like Dracula, characters begin traveling to "the other side" of reality, and the dialog gets increasingly humorous.<br /><br />And just when I thought it had settled into a groove, the picture changes again, becoming really dark and bizarre. I won't spoil it for first time viewers, but there's an amazing sequence about hollow people, lots of chat about the abuse of religion by society, and some over-the-top gore effects. And did I mention Stephen Malkmus? This isn't a perfect movie (in case you haven't figured that out from its appearance at a B-Movie festival), but it's well worth the time for adventurous viewers. Great visuals, cool soundtrack, lots of interesting ideas. The acting is a little zany at times, but I think that's the point.<br /><br />Funny I had to go to Breda to see find an American picture that looked like a British horror movie. You figure that one out...
+----------------------------------------------------------------------
+
+Review index: 9700
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 93.39%
+Review length: 235 tokens
+Truncated: False
+
+Original review:
+I love the premise, but it's replay value is only for certain parts(the opening scene of course). Some characters are a bit outrageous, but they are entertaining none the less. I think the Ballping sh-t was pushing it. I know it was to show that Nick and Casey were living foul out in LA and to show why Casey quit the lifestyle, I just think that the flashback's story could have been better. Also the Jamaican guy rapping on the phone is clever and entertaining, but once again I think the story was told sloppy. It really seems unbelievable. I actually believe Swordfish (the other movie Woods has written) more than some of the parts in Thursday because the government keeps sh-t a secret all the time, and has organizations set up that the public will never know about.<br /><br />Thursday is the best Quentinesque movie I've seen. I think Woods is imaginative,clever and has witt; however, his work needs more maturation to even to get to the Natural Born Killer script (not Stone's movie) level. How old is he anyway?
+----------------------------------------------------------------------
+
+Review index: 9283
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 63.54%
+Review length: 249 tokens
+Truncated: False
+
+Original review:
+The last of the sequels,not counting Abbott and Costello meet Frankenstein which was more or less a spoof.this time count Dracula (John Carridine)takes center stage seeking a cure for his vampirism from a kindly doc(Onslow Stevens).well good ole Larry Talbot(Lon Chaney Jr)shows up also seeking a cure.the good doc succeeds in curing Larry's werewolfism,but Dracula tricks the doc and ends up contaminating his blood and makes the good doc a crazed lunatic.oh and all this time big Franky(Glenn strange)lies on a table awaiting his electricity fix so he can wreak some havoc.this was kind of a short movie,around 70 minutes and some change,but the action is there,and the great actors are there as well.Lionel atwill turns up as a police inspector,heres some trivia,Lionel atwill appeared in son of Frankenstein,ghost of Frankenstein,Frankenstein meets the wolf-man,and house of Frankenstein. and then this one.if there was another in the series they May have added the creature from the black lagoon to the line up,I'm giving house of Dracula 8 out of 10.
+----------------------------------------------------------------------
+
+======================================================================
+HIGH-CONFIDENCE FALSE POSITIVES
+======================================================================
+
+Review index: 18557
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 99.83%
+Review length: 73 tokens
+Truncated: False
+
+Original review:
+This is definitely one of the best Kung fu movies in the history of Cinema. The screenplay is really well done (which is not often the case for this type of movies) and you can see that Chuck (in one of his first role)is a great actor. The final fight with the sherif deputy in the bullring is a masterpiece!
+----------------------------------------------------------------------
+
+Review index: 24932
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 99.83%
+Review length: 664 tokens
+Truncated: True
+
+Original review:
+Heftig og Begeistret (Intense and Enthusiastic) is a documentary-like story of a male choir up in Berlevåg in the very northern part of Norway, where the weather is cold and hostile, the days are dark during the winter and the towns are faced with young people moving to the more populated parts in the south of Norway, where the climate is warmer and there are more opportunities.<br /><br />The most beautiful part of this movie is the humans themselves. The people in the choir, who are aged from 30 to 95, all have unique, colorful lives and are very enjoyable beings. They are characterised by the harsh climate and the recession of the North and have adapted to the way of living required. Throughout the movie, we learn a bit about many people in the choir and we follow them through songs, some events in a church and on the harbour, and in the end, a trip to Murmansk.<br /><br />The outside environment filmed in the movie is very beautiful and characterised by the Norwegian nature. The scenography is also natural and taken directly from the choir and from the peoples lives that we meet. Thei r livingrooms, the bathroom, the kettle on the oven; there is nothing artificial about this movie, not the people, not the environment, not their music and not their feelings. Everything is as real as can be.<br /><br />It all loses out though when it comes to giving a story. It is very beautiful and real, but why do we see it? Is it because of the songs? Is it because of the nature? Or is it simply just to see a story about Berlevåg Mens-Choir, about their life and some of the trips they have. The message, if there is any, is that this small society copes with life through such social events like the choir. The choir have kept the people together for many many years.<br /><br />It is all nice, but being as popular as it has been, seen by almost 200.000 in Norway, there is something wrong. There is no beginning or end to it. Nobody gains or loses anything, nobody reveals any message or tries to convince the audience of that this is good or that life up there is great. Why was this movie made?<br /><br />I am sorry. It is a nice movie about good people, but compared to the average European, Scandinavian or Norwegian movie - this does not deserve a 9 out of 10. It is closer to 4 out of 10, and that is what I will give it.<br /><br />If you see this movie in a theater, you should expect the average age on the audience to be around 55-60. It has reported to be consistently high in all theaters. Maybe this is also the reason for it receiving such very high praise in the news and good grades also on the IMDB: It is a movie about elders, for elders. It is a movie of "I regret nothing in my life", and a story saying that living in a small town like Berlevåg, might be a nice life too.
+----------------------------------------------------------------------
+
+Review index: 14867
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 99.83%
+Review length: 100 tokens
+Truncated: False
+
+Original review:
+This movie was pure genius. John Waters is brilliant. It is hilarious and I am not sick of it even after seeing it about 20 times since I bought it a few months ago. The acting is great, although Ricki Lake could have been better. And Johnny Depp is magnificent. He is such a beautiful man and a very talented actor. And seeing most of Johnny's movies, this is probably my favorite. I give it 9.5/10. Rent it today!
+----------------------------------------------------------------------
+
+======================================================================
+HIGH-CONFIDENCE FALSE NEGATIVES
+======================================================================
+
+Review index: 4520
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 99.71%
+Review length: 626 tokens
+Truncated: True
+
+Original review:
+------ Spoilers----- Spoilers----- Spoilers--------just a few small ones <br /><br />Saw this on Satilite channel, missed the first 30 min of movie, will keep this comment short and informative.<br /><br />The movie is basically about 5 characters,The acting is very bad for afew characters. 1 girl with the help of another girl kidnaps 3 different people but it backfires and the 3 kidnap the 2. This is one of those types of movies where the script writers try to be thought provoking or philosophical, mysterious and ... you get the point; but do to their own, personal, lack in thinking they fall terribly short. Like one of the captives who is supposed to be some type of psychology nerd - looks the part but his tongue can't speak it. THe writers think that if the nerd uses a lot of 8 letter words amateurishly - unknowingly i believe - that the viewers will be ignorant enough to believe it. I wish i could give an example but i cant recall any - exactly as it was said. The ending was bad as well. But the one female captive acted her role as an old and relatively wise lady, although she, as well as the rest, had a lot of cliché s.<br /><br />So Why would i give this movie a 7 stars if I thought all the above? Simple, I give the entire seven stars to LISA KELLER - one sexy a$$ momma. SHE is FINE lol. I am an appreciator of beauty, and she is exactly that. But don't get me confused because I'm not a pervert and this movie is NOT a porno in any way. their is somethin about her I cant explain, but i like it. I remember the scene where a captive has broke free and as he looks for a way out, bumps into Keller. She tries to get way but she doesn't have a chance. He throws her down, kneeling on the stairs and he pulls her pants down, no panties ;). Now, although she has an AMAZING ass - and the this shot leaves little to the imagination for a long 30 seconds i think - it was her facial expression that got me. she wanted it, and that look had me thinking i was behind that. I would have torn that booty up! After that expression, i jus couldn't look at her objectively anymore, I WAS IN LOVE. lol. I am glad to have seen this movie but if Lisa Keller wasn't playing the lead role, I would have changed the channel.. well... after i had seen the scene i mentioned above. I am a LISA KELLER fan know, but is seems that she isn't a consistent actor, seeing this 2003 movie is her latest. But i am lookin forward to another movie with her in it.
+----------------------------------------------------------------------
+
+Review index: 9229
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 99.68%
+Review length: 662 tokens
+Truncated: True
+
+Original review:
+I just saw this for the first time in 10 or 15 years...maybe close to 20. In some ways, it was better than I remembered...in other, it was MUCH worse.<br /><br />First of all, there's the music. It's just plain awful. There are only 5 songs in the movie, most of them used more than once. The opening song is shrieked by a chorus of annoying children, and the disco-y title track is performed by Rick Dees. It doesn't get any worse than that. Even the background music is terrible, with much of it repeating the themes of the other nauseating tunes. We also get some truly lame slapstick, mostly in the opening credits.<br /><br />On the other hand, Bill Murray is spot on brilliant as usual...you have to wonder if he ad-libbed the whole thing, or if the writers just gave him all the funny lines. Or maybe he's just that great- turning a weak script into comic genius. The best part are his surreal PA announcements. ("Lobsters...get out of here...you're a menace!")<br /><br />You also get a lot more character development than you have any right to expect in a movie like this. At least half the characters seem like real people...and mostly real people you would like to have around. Even "Spaz" gets to do a more than any other Eddie Deezen-type character ever did, and when he gets the girl, it's plausible. (She's not absurdly hot, but he doesn't automatically pair up with one of the nerd girls- see "Revenge Of The Nerds" for examples of both cinematic phenomenons.)<br /><br />And when the plot seems clichéd...well, ya gotta wonder if it wasn't a cliché yet when they made this. While it wasn't the first summer camp movie- ya gotta go back at least to "The Parent Trap"- it's certainly the movie that made it it's own genre. In fact, I was surprised that there was no Talent Show scene..."Wet Hot American Summer" spoofed the summer-camp genre so perfectly, I just assumed everything in it came straight out of Meatballs. (I also half-expected Jon Cryer to pull up in a convertible with a chimp, thanks to "Mr. Show's" epic camp-olympiad spoof "Monk Academy") <br /><br />Anyway, this one seems to be vanishing a little as far as the late-70's/early 80's comedies- it's not a cable staple anymore, and certainly doesn't have the cult following of Caddyshack or Animal House. I was pleased to catch it on Showtime today- and in High Definition at that! Sure, it's pretty awful in spots, but you could do a lot worse in a 70's/80's teen comedy. And again, Murray is a genius.
+----------------------------------------------------------------------
+
+Review index: 4493
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 99.68%
+Review length: 711 tokens
+Truncated: True
+
+Original review:
+**SPOILERS AHEAD**<br /><br />It is really unfortunate that a movie so well produced turns out to be<br /><br />such a disappointment. I thought this was full of (silly) clichés and<br /><br />that it basically tried to hard. <br /><br />To the (American) guys out there: how many of you spend your<br /><br />time jumping on your girlfriend's bed and making monkey<br /><br />sounds? To the (married) girls: how many of you have suddenly<br /><br />gone from prudes to nymphos overnight--but not with your<br /><br />husband? To the French: would you really ask about someone<br /><br />being "à la fac" when you know they don't speak French? Wouldn't<br /><br />you use a more common word like "université"? <br /><br />I lived in France for a while and I sort of do know and understand<br /><br />Europe (and I love it), but my (German) roommate and I found this<br /><br />pretty insulting overall. It looked like a movie funded by the<br /><br />European Parliament, and it tried too hard basically. It had all<br /><br />sorts of differences that it tried to tie together (not a bad thing in<br /><br />itself) but the result is at best awkward, but in fact ridiculous--too<br /><br />many clashes that wouldn't really happen. Then the end of the<br /><br />movie--the last 10 minutes--ruined all the rest. Why doesn't Xavier<br /><br />talk to the Erasmus students he meets back in Paris? Why does<br /><br />he just walk off? Why does he just run away from his job, is that<br /><br />"freedom"? And in the end, is the new Europe supposed to rest on<br /><br />a bunch of people who smoke up and shag all day? Is this what<br /><br />it's made up of? <br /><br />Besides, the acting was pretty horrible. I can't believe Judith<br /><br />Godrèche's role and acting. Why was she made to look like<br /><br />Emanuelle Béart so much? At first I thought Xavier was OK but<br /><br />with retrospect I think he was pretty bad. <br /><br />And that's all really too bad, because technically (opening credits,<br /><br />scenes when he's asking what papers he needs) it was really<br /><br />good (except for sound editing around the British siblings), and the<br /><br />soundtrack was great too. So the form was good, but the content<br /><br />pretty horrible.
+----------------------------------------------------------------------

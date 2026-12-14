@@ -1,0 +1,28 @@
+Using device: cuda
+
+Evaluating CNN on official test set...
+
+========== CNN EVALUATION TIME ==========
+Test evaluation time: 1.65 seconds
+Test evaluation time: 0.03 minutes
+
+========== CNN TEST RESULTS ==========
+Accuracy:  0.8551
+Precision: 0.8857
+Recall:    0.8155
+F1 Score:  0.8491
+
+Confusion Matrix:
+[[11184  1316]
+ [ 2306 10194]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative       0.83      0.89      0.86     12500
+    Positive       0.89      0.82      0.85     12500
+
+    accuracy                           0.86     25000
+   macro avg       0.86      0.86      0.85     25000
+weighted avg       0.86      0.86      0.85     25000
+

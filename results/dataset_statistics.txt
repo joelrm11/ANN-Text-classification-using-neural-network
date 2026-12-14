@@ -1,0 +1,93 @@
+Loading official IMDB dataset...
+Reproducing original training-validation split...
+Training reviews: 20000
+Validation reviews: 5000
+Test reviews: 25000
+
+Calculating review lengths before truncation...
+
+========== TRAINING SET ==========
+Number of reviews: 20000
+Minimum length: 10
+Maximum length: 1873
+Mean length: 242.27
+Median length: 180.00
+Standard deviation: 179.82
+25th percentile: 131.00
+75th percentile: 295.00
+95th percentile: 623.00
+Reviews exceeding 256 tokens: 6159
+Percentage exceeding 256 tokens: 30.80%
+Total original tokens: 4845454
+Total retained tokens: 3649013
+Total removed tokens: 1196441
+Percentage of tokens retained: 75.31%
+
+========== VALIDATION SET ==========
+Number of reviews: 5000
+Minimum length: 12
+Maximum length: 2525
+Mean length: 242.28
+Median length: 182.00
+Standard deviation: 180.10
+25th percentile: 132.00
+75th percentile: 294.00
+95th percentile: 610.00
+Reviews exceeding 256 tokens: 1546
+Percentage exceeding 256 tokens: 30.92%
+Total original tokens: 1211419
+Total retained tokens: 914665
+Total removed tokens: 296754
+Percentage of tokens retained: 75.50%
+
+========== TEST SET ==========
+Number of reviews: 25000
+Minimum length: 6
+Maximum length: 2389
+Mean length: 236.80
+Median length: 178.00
+Standard deviation: 174.81
+25th percentile: 130.00
+75th percentile: 288.00
+95th percentile: 604.05
+Reviews exceeding 256 tokens: 7374
+Percentage exceeding 256 tokens: 29.50%
+Total original tokens: 5920022
+Total retained tokens: 4518729
+Total removed tokens: 1401293
+Percentage of tokens retained: 76.33%
+
+========== ALL LABELLED REVIEWS ==========
+Number of reviews: 50000
+Minimum length: 6
+Maximum length: 2525
+Mean length: 239.54
+Median length: 179.00
+Standard deviation: 177.38
+25th percentile: 131.00
+75th percentile: 291.00
+95th percentile: 612.00
+Reviews exceeding 256 tokens: 15079
+Percentage exceeding 256 tokens: 30.16%
+Total original tokens: 11976895
+Total retained tokens: 9082407
+Total removed tokens: 2894488
+Percentage of tokens retained: 75.83%
+
+========== CLASS DISTRIBUTION ==========
+
+Training set:
+Positive reviews: 10000
+Negative reviews: 10000
+
+Validation set:
+Positive reviews: 2500
+Negative reviews: 2500
+
+Testing set:
+Positive reviews: 12500
+Negative reviews: 12500
+
+Generating review length histogram...
+Histogram saved successfully!
+Dataset statistics completed!

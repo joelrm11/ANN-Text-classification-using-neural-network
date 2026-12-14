@@ -1,0 +1,192 @@
+
+======================================================================
+RANDOM FALSE POSITIVES
+======================================================================
+
+Review index: 22325
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 94.44%
+Review length: 333 tokens
+Truncated: True
+
+Original review:
+New Year's Day. The day after consuming a few too many vodka martinis and Cosmopolitans mixed with a bunch of bubbly at midnight, my wife and I discovered the local cable company is offering up the digital specialty channels for free for the month of January. We had a choice - do we make use of the freebie channels or do we start watching the eight seasons of X-Files on DVD that we received from our daughter for Christmas?<br /><br />We elected for the digital freebie since the DVDs are going nowhere and we need something like ten twelve-hour days to watch all the X-Files beginning to end. The Drive-In channel was offering a horror classic three movie marathon: Asylum (1972), House of the Damned (1996) and The Pit and the Pendulum (1961). Asylum is well-reviewed here and the Pit and the Pendulum was on too late for us to watch which meant we could really only be properly critical for House of the Damned.<br /><br />To be honest, we tried to be serious about the movie since its stars have reasonably good acting credentials - Greg Evigan (William Shatner's over-written Tekwars) and Alexandra Paul (the only Baywatch babe who could act although she has the body of a ten-year-old boy). Unfortunately, we soon dissolved to giggles, under the influence of a little hair-of-the-dog, as we each shouted out the names of movies from which this dog borrowed its scenes: Poltergeist, The Shining, Hell House, House On Haunted Hill, Ghost Busters!<br /><br />The acting, especially by Evigan's real-life daughter, wasn't too bad considering the silly script they had to work with. The CGI, for 1996, was hilarious - at its worst point in the final scene when it should have been the most horrific it was so bad my wife and I dissolved in laughter.<br /><br />Overall: Acting 4/5, Script 2/5, SFX 0/5
+----------------------------------------------------------------------
+
+Review index: 18256
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 75.89%
+Review length: 90 tokens
+Truncated: False
+
+Original review:
+Harrison Ford playing a playing a cop in a crime thriller. The perfect ingredients it SEEMS for top entertainment with Harrison back to his Indy and Han Solo best, protecting a witness from ruthless and merciless murderers. How easy it is to be fooled. If the film concentrated on the main, supposed, themes of crime and suspense instead of putting up barns and shoving ice creams in peoples faces it possibly could have been more worthwhile. Unbelieveably predictable with the best method of despatching of a foe is with corn.
+----------------------------------------------------------------------
+
+Review index: 20990
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 50.28%
+Review length: 238 tokens
+Truncated: False
+
+Original review:
+Michael Caine's character has problems. He's a plain, nearsighted, insecure man in his mid-40s. He's married but his wife doesn't seem to love him anymore. He has a poor relationship with his only daughter. But his most immediate problem is that a stunningly beautiful young woman, played by Michelle Johnson, is pursuing him too ardently, kissing him, groping him, and trying to initiate sex at every opportunity. What's the poor fellow to do? <br /><br />This movie should be taken out of the Comedy section and placed under Science Fiction. Only an intergalactic brain chip can explain the actions of Michelle Johnson's character. Let's see - 3 billion men in the world - she can pretty much have her pick - she goes with an clumsy, aging loser. This goes beyond a middle-aged male fantasy into something so delusional, you just hope that everyone involved voluntarily submitted to therapy.<br /><br />There's not really anything funny here. There are some quick attempts at wit from Caine, who often seems to playing Hawkeye Pierce more than a new character. Joseph Bologna is like fingernails on a chalkboard. Michelle Johnson is no actress - she has one crying scene that wouldn't pass muster in a high school play - but she is beautiful and she does take her clothes off. So buy the DVD, skip to scenes 4 and 9, and forget the rest.
+----------------------------------------------------------------------
+
+Review index: 13816
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 94.23%
+Review length: 309 tokens
+Truncated: True
+
+Original review:
+How do I describe the horrors?!!! First, some points: First, this review should be taken with a grain of salt -- I saw this over 20 years ago, when I was a boy, at the Museum of Modern Art in New York City.<br /><br />Secondly, I am giving away some scenes and plot points. However, it does not have much of a plot.<br /><br />Finally, I don't enjoy these type of art films anyway.<br /><br />This film was directed by proto-auteur Luis Bunuel. He was a surrealist and dadaist. These were modernist themes or movements popular critically in the 1920's and early 1930's. Surealism was the school of art that made things hyper-real, yet often had Freudian symbolism. Dadaism is based on what is supposedly the first word made by an infant -- Dada, or father.<br /><br />Made in black and white, it was also made by a band of communists (or as they preferred the term, socialists). Bunuel and his group of fellow film-makers and artistes had been working on a number of symbolic ideas and issues in Spain and France between the world wars.<br /><br />Dadaism and surrealism influenced a lot of artists -- The Police (Doo doo doo da), poet Arthur Rambaud, Edvard Munch (The Scream), Rene Magritte (floating hats in space), Salvador Dali (melting clocks), and even Hitchcock (Psycho). No Norman Rockwell.<br /><br />Here's what I recall most about this film: a girl meets up with a cow; her eye gets slashed by a razor; clownish men cavort in a meadow. There is not, as I said, much of a plot, but then again, that must be the point.<br /><br />This was attacked as porn back then, and would be again today. One of the trade-marks of surrealism is a significant anti-feminism.
+----------------------------------------------------------------------
+
+Review index: 18186
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 55.10%
+Review length: 585 tokens
+Truncated: True
+
+Original review:
+"You know - I've been in some towns where the girls weren't all that pretty. In fact I've been in some towns where they're downright ugly. But it's the first time I've been in a town where there are no girls at all" I am sure the fans of great classic remember this phrase that belongs to Vin... one of the TRULY magnificent seven (from the first movie)...<br /><br />Now I'd want to re-phrase him here. You know - I've seen some movies where the plot isn't all that good. In fact I've seen some movies where the plot is terrible, but that's first time in my life that I saw the film where there isn't any plot at all.<br /><br />OK. Maybe my above statement is little bit over the top, but honestly... how one can call the plot a crap that is going on in this movie. The bad guy (oh, don't ask me to give you his name, because I don't remember and his not even somehow close to Calvera who's name and character is unforgettable...) is trying to build the church in the name of his late sons, that were killed in some battle, and this bad guy is kidnapping poor villagers to force them to build the church...<br /><br />first of all how big must be church to have to force hundreds of villagers to build it... is it some Egyptian pyramid or something? but OK, let's stop here about the plot and absolutely forgettable character of a bad guy and let's say few words about The Seven itself...<br /><br />Yul brynner's good old Chris, always calm, always silent, talking less but talking wise is gone (unfortunately). Oh no... he's as calm as he was... but now, he's calmness are so fake that you just don't buy it. (imagine, he meets a good old friend Chico, who he must rescue after so many years and there is just a few "hi, Hello" and not even handshake (as far as I remember))... honestly, it looks more like meeting of two strangers in some internet chat, rather then meeting of Chris and Chico. That makes "new Chris" more look like robocop or terminator rather then our beloved wise quickgun...<br /><br />I won't stop here talking about other characters. There simply aren't ANY... (imagine if strong actor like Yul Brynner is so much fake forgettable, then what will be other characters look like)...<br /><br />There still are some attempts to give us a background story for each one of them... for example one is women favorite guy, second is a man with dark past who's wife was raped and killed by indians and he since then is killing everyone and everything that is moving... but non of these characters are making any sense or non of them can take your heart.<br /><br />I remember I was a little child and when O'reilly (Charles Bronson's character) died in the first movie I was crying. Here, I just didn't care about each one of them... even if whole of them with all the crew of the film would die, it seems I wouldn't care more...<br /><br />So, please, go and SEE THIS MOVIE... I recommend it, because you won't have the other chance to see something worse then it.
+----------------------------------------------------------------------
+
+======================================================================
+RANDOM FALSE NEGATIVES
+======================================================================
+
+Review index: 12291
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 74.16%
+Review length: 51 tokens
+Truncated: False
+
+Original review:
+Everything about this film is simply incredible. You truly take this journey through the eyes and soul of a child.<br /><br />I do feel it is important to note this tale is about child abuse. Don't rent it for your kids thinking it is a fun, disney-esque film.
+----------------------------------------------------------------------
+
+Review index: 1393
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 94.43%
+Review length: 57 tokens
+Truncated: False
+
+Original review:
+I watched this movie the night it premiered on MTV. Usually to me MTV Movies are kind of stupid but this one was so good. Summer Phoenix is an amazing actress and I thought that Nick Stahl was good too. If MTV started showing more movies like this I would probably enjoy the channel a lot more.
+----------------------------------------------------------------------
+
+Review index: 6722
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 99.95%
+Review length: 226 tokens
+Truncated: False
+
+Original review:
+Nazarin is some kind of saint,he wants to live in life exactly how Christ taught man to do.But it's too late:now the Catholic Church is between the hands of a wealthy bourgeoisie,the bishops live in luxury and don't give a damn about the poor and the sick.That's why our hero can't follow the way his hierarchy asks him to follow.So he divests himself of everything,and on his way to purity,he's joined by some kind of Mary Magdelene and a woman who's attracted by him sexually (the scene between this girl and her fiancé is telling).In Spain (it was the late fifties),they thought Nazarin was a Christian movie!Knowing Luis Bunuel,it was downright incongruous:all his work is anticlerical to a fault.Comparing Nazarin and his "holy women" to Jesus is a nonsense.On Nazarin's way,only brambles and couch grass grow.His attempt at helping working men on the road is a failure,he's chased out as a strike-breaker.All his words amount to nothing.At the end of the journey,he's arrested and offered a pineapple by a woman(Bunuelian sexual symbol). Thanks to "Nazarin" ,Bunuel was allowed to return to Spain (where the censors had not got a clue ) and to direct "Viridiana".
+----------------------------------------------------------------------
+
+Review index: 9675
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 62.05%
+Review length: 784 tokens
+Truncated: True
+
+Original review:
+I first saw this film by chance when I was visiting my uncle in Arizona about 3 and 1/2 years ago. The VHS print was a little faded looking, but I was very haunted by what I had watched. Did it all make sense? Well, honestly, no it didn't. However, this is a film that requires more than one viewing to understand all of its aspects. The beautifully tragic score haunted me and the bizarre images made quiet an impression.<br /><br />Well, when I found out that Anchor Bay had released this oddity on DVD, I picked it up immediately. I was very pleased by the transfer, though I felt the extras rather lacking. Though the film concerns the "O" and Sir Stephen characters, it really has nothing to do with Pauline Reage's original novel or the 1974 film The Story of O. However, the film does pay attention to artistic detail and symbolism of an almost mystic kind. "O" decides to prostitute herself for Sir Stephen in violent 1920s Hong Kong. Her mission is to prove her unending devotion and love for her master through giving her body to other men. Naturally, Sir Stephen enjoys watching her during her unpleasant sexual escapades and even finds himself a mistress. However, the tables are turned when "O" actually finds a kind of love with a young male admirer. Suddenly, Sir Stephen feels the threat...<br /><br />I feel that the deep meaning behind the film (including the tragic score and artistic direction) really make this film a classic. The viewer is introduced not only to the lives and pasts of "O"'s fellow brothel mates, but the turmoil of 1920s Hong Kong is also explored. Like the political setting, the prostitutes all find themselves in need of belonging. No one is happy in the film, even if they believe that they are. (However, "O" does find a sense of happiness with her young admirer). One prostitute tearfully remembers how her father used to act like a dog when she was drunk, naturally leading to a fetish for having her customers act like a dog. Another older prostitute is obsessed with her past as an actress. She cannot let that vision go. She treats her clients as co-stars and even swears she hears a piano in the river. <br /><br />As for "O", she has a flashback about her father leaving her in a chalk circle. When he leaves, she feels a sense of abandonment. Of course, in that same flashback Kinski suddenly becomes her father. I was very, very disturbed by this image. I truly felt for "O" at this point in the film. She hardly ever smiles and this scene really explains why. Her fear of abandonment is so great that she sees Sir Stephen as her father and caters to his every obscene demand in hopes of proving her love. <br /><br />Another curious aspect of the film is the young child (that ages at the end) that sells fortune in a box. It is a very random character, but somehow it just adds to the sense of loss and emptiness in the film. At one point, the director even uses painted cardboard figures to represent people. Now, if that isn't symbolism for you! (Laugh) <br /><br />All in all, I really love this film. I feel that it is a very deep and somewhat moving experience. It has erotic scenes, but the scenes aren't really meant to arouse. Like the lives of the characters, the sex acts are empty. They are motions, but lack feeling and tenderness. (Once again, the only tender scene is between "O" and the young man). "O" believes she is in love and that lowering herself is an honor, however, she finds in the end that she has choices. She too can be her own person and pursue her own happiness, however, she also has the option to stay in that circle that her father drew. The director leaves a lot of unanswered questions, however, some things don't need answers. The viewer will make the judgment that works for them. <br /><br />I must say that I wish a special edition of this DVD would be released that had director commentary. I think it would be fascinating to hear his opinion of the film and its message years later. It is a shame that the soundtrack was never released. This film has a truly haunting and heart breaking score. There is something about the lingering vocals that send a chill up my spine. I can truly feel the sense of loneliness in the film by just listening to the music.
+----------------------------------------------------------------------
+
+Review index: 9360
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 66.24%
+Review length: 330 tokens
+Truncated: True
+
+Original review:
+How important is the director, anyway? In this film, made in the politically tumultuous times of the late 60s where questions of social organization were prime conflicts, asks that question by making a movie that turns the camera away from the action and only begs to reveal the director, William Greaves. It is an important work, as it shows like no other movie shows the difficulties in blocking, organizing, and setting the scene; it reveals the role of the crew, something most directors frankly would like to disappear completely and that the invisibility of is essential for suspending disbelief; and it also puts into consideration the role of performance and scripting and how they match/don't match reality and what that has to say about how the director ultimately influences reality (if at all).<br /><br />The documentary, or pseudo-documentary, or fictional narrative (whichever you prefer, via your interpretations of the themes) has its brain in the over-educated, over-intellectual crew, its guts in the lost performers struggling to understand the vague and ambiguous directions, and its heart in the director, who stands in as the desire to portray, to represent, to express without any idea how to do any of those things or why he wants to do it. It's a film that purposefully repeats banalities just to see if they can become more than banalities. It's a film that sometimes shows the multiple shots simultaneously, just to leave the editing to the audience and also reveal how disturbingly different shots change perspective.<br /><br />It's an important work, and something that everyone interested in the industry and process of film-making should watch and understand. It, like many experimental films, has no real mass-audience appeal--it's not for them. It's for the industry, and its for the 60s, asking what to do with a group-effort medium that still relies on a single "voice" and "author".<br /><br />--PolarisDiB
+----------------------------------------------------------------------
+
+======================================================================
+HIGH-CONFIDENCE FALSE POSITIVES
+======================================================================
+
+Review index: 23999
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 100.00%
+Review length: 243 tokens
+Truncated: False
+
+Original review:
+The only reason this movie is not given a 1 (awful) vote is that the acting of both Ida Lupino and Robert Ryan is superb. Ida Lupino who is lovely, as usual, becomes increasingly distraught as she tries various means to rid herself of a madman. Robert Ryan is terrifying as the menacing stranger whose character, guided only by his disturbed mind, changes from one minute to the next. Seemingly simple and docile, suddenly he becomes clever and threatening. Ms. Lupino's character was in more danger from that house she lived in and her own stupidity than by anyone who came along. She could not manage to get out of her of her own house: windows didn't open, both front and back doors locked and unlocked from the inside with a key. You could not have designed a worse fire-trap if you tried. She did not take the precaution of having even one extra key. Nor could she figure out how to summon help from nearby neighbors or get out of her own basement while she was locked in and out of sight of her captor. I don't know what war her husband was killed in, but if it was World War II, the furnishings in her house, the styles of the clothes, especially the children and the telephone company repairman's car are clearly anachronistic. I recommend watching this movie just to see what oddities you can find.
+----------------------------------------------------------------------
+
+Review index: 17761
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 100.00%
+Review length: 74 tokens
+Truncated: False
+
+Original review:
+This film has the language, the style and the attitude down ... plus greats rides from Occy (a world champ) and the great Jerry Lopez. John Philbin as Turtle has the surf pidgin down, and the surfing scenes are still the best ever. A true classic that can be seen many times. Nia Peeples is a babe, and Laird Hamilton shows the early stuff that has made him the world's number one extreme surfer.
+----------------------------------------------------------------------
+
+Review index: 24110
+Actual sentiment: Negative
+Predicted sentiment: Positive
+Confidence: 100.00%
+Review length: 536 tokens
+Truncated: True
+
+Original review:
+Beware, My Lovely (1952) Dir: Harry Horner <br /><br />Production: The Filmmakers/RKO Radio Pictures<br /><br />Credulity-straining thriller from the pioneering producer team of Collier Young and Ida Lupino, aka The Filmmakers (with Lupino pitching in with some uncredited direction). <br /><br />Robert Ryan is the 'peril' and Ida Lupino is the 'woman' in this entry in the 'woman in peril' style film. Ryan plays Howard Wilton, a tightly-wound psychotic handyman drifter (noooo, Ryan? I know, hard to believe). Lupino is the lonely war widow, Helen Gordon, who hires Howard to do some work around her house. Things go downhill from there as Howard makes Helen a prisoner in her own home. <br /><br />Howard has a nasty secret, not that he could reveal it. You see, consciousness is a real challenge for him. Maintaining it, that is. He has an unfortunate habit of coming to and finding his employers dead. This is part of the film's problem. The nature of Howard's psychosis is so extreme that it is nearly impossible to believe that he's been free to roam from town to town unobstructed, even in the year 1918 (when the film is set). He can't remember anything that happened ten minutes ago. His violent, threatening, anti-social tendencies are set off by the smallest and most common of things (a young girl flirting, inadequacies involving the war, due to his being rejected for service). I don't know how he even made it past the interview with Helen. There are other implausibilities. If you were locked in your house with a madman, but nonetheless left on your own for periods of time, couldn't you figure out a way to escape? <br /><br />Ryan, I think, is defeated by the material. It feels like he's overplaying his hand. His series of tics and spasms and the tightly coiled bursts of dementia all have a been-there, done-that robotic feel to them. At this point in his career he'd probably played this character, to some degree, ten times and it shows. We are encouraged to empathize with Howard (I didn't) through shown bits of humanity, like him being stopped in his tracks by a music box and his relating to a group of children who won't judge him. Lupino just has to act frazzled and in distress, which she is more than capable of and does. <br /><br />The picture had one thing going for it; what would be the eventual resolution of the conflict? So naturally there was a disappointing ending that was abrupt and ineffective. <br /><br />Of slight interest was a recurring motif where the camera would catch Howard's reflection (in mirrors, water, Christmas tree decorations). This indicated something going on, or about to go on, in his head. Horner (1953's Vicki), who made his reputation in production design, does a fine job of making the house feel like a prison. Credit too, the always reliable RKO art department for the work on the house. In the end, sub-standard work from the principals, who all have much better films to their credit. <br /><br />*½ out of 4
+----------------------------------------------------------------------
+
+======================================================================
+HIGH-CONFIDENCE FALSE NEGATIVES
+======================================================================
+
+Review index: 6132
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 100.00%
+Review length: 57 tokens
+Truncated: False
+
+Original review:
+David Morse and Andre Braugher are very talented actors, which is why I'm trying so hard to support this program. Unfortunately, an irrational plot, and very poor writing is making it difficult for me. I'm hoping that the show gets a serious overhaul, or that the actors find new projects that are worthy of them.
+----------------------------------------------------------------------
+
+Review index: 2617
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 100.00%
+Review length: 150 tokens
+Truncated: False
+
+Original review:
+Yeah, I guess this movie is kinda dull compared to some of Pam Grier's other films. The plot is overly familiar, the dialog stilted, and some of the acting isn't too good. But it's worth seeing for the lengthy stretch near the end of the film, where we see Ms Grier in a sexy blue wetsuit, with the zipper half unzipped. Yeah, it seems like a frivolous point when discussing an actress of Pam Grier's talent, but she also happens to be an extremely gorgeous woman, and back in the day, she had a body that wouldn't quit. It's nice to see it being showcased in a tight wetsuit. Rent the DVD, and then tell me I'm wrong. Can't, can you? That's because you know I'm right! :-) And yes, I really did give a 10 just for the wetsuit scenes! ;-)
+----------------------------------------------------------------------
+
+Review index: 5884
+Actual sentiment: Positive
+Predicted sentiment: Negative
+Confidence: 100.00%
+Review length: 31 tokens
+Truncated: False
+
+Original review:
+Complete entertainment! Although there are many strange things in the movie that the fairy tale itself doesn't have them including the autumn characters (mother and daughter) the general concept rocks.
+----------------------------------------------------------------------

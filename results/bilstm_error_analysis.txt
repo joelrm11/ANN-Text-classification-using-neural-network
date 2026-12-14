@@ -1,0 +1,72 @@
+Using device: cuda
+
+Loading official test dataset...
+
+Evaluating BiLSTM on official test set...
+
+======= BiLSTM EVALUATION TIME =======
+Test evaluation time: 4.94 seconds
+Test evaluation time: 0.08 minutes
+
+======= BiLSTM TEST RESULTS =======
+Accuracy:  0.8618
+Precision: 0.8606
+Recall:    0.8636
+F1 Score:  0.8621
+
+Confusion Matrix:
+[[10751  1749]
+ [ 1705 10795]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative       0.86      0.86      0.86     12500
+    Positive       0.86      0.86      0.86     12500
+
+    accuracy                           0.86     25000
+   macro avg       0.86      0.86      0.86     25000
+weighted avg       0.86      0.86      0.86     25000
+
+
+========== BiLSTM ERROR ANALYSIS ==========
+Loading original test reviews...
+Original reviews: 25000
+Encoded test labels: 25000
+Model predictions: 25000
+Model probabilities: 25000
+Review counts and labels match successfully!
+Verifying encoded review alignment...
+All original and encoded test reviews match!
+
+========== MISCLASSIFICATION SUMMARY ==========
+Total test reviews: 25000
+Correct predictions: 21546
+Incorrect predictions: 3454
+False positives: 1749
+False negatives: 1705
+Overall error rate: 13.82%
+
+========== TRUNCATION ERROR ANALYSIS ==========
+
+Untruncated reviews:
+Total reviews: 17626
+Incorrect predictions: 2106
+Error rate: 11.95%
+Accuracy: 88.05%
+
+Truncated reviews:
+Total reviews: 7374
+Incorrect predictions: 1348
+Error rate: 18.28%
+Accuracy: 81.72%
+
+========== REVIEW LENGTH COMPARISON ==========
+Mean length of correctly classified reviews: 230.04
+Mean length of incorrectly classified reviews: 278.97
+
+Misclassified reviews exported to: results\bilstm_misclassified_reviews.csv
+
+Selected error examples saved to: results\bilstm_error_examples.txt
+
+BiLSTM error analysis completed successfully!

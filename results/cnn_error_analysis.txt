@@ -1,0 +1,70 @@
+Using device: cuda
+
+Evaluating CNN on official test set...
+
+========== CNN EVALUATION TIME ==========
+Test evaluation time: 1.68 seconds
+Test evaluation time: 0.03 minutes
+
+========== CNN TEST RESULTS ==========
+Accuracy:  0.8665
+Precision: 0.8799
+Recall:    0.8490
+F1 Score:  0.8641
+
+Confusion Matrix:
+[[11051  1449]
+ [ 1888 10612]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative       0.85      0.88      0.87     12500
+    Positive       0.88      0.85      0.86     12500
+
+    accuracy                           0.87     25000
+   macro avg       0.87      0.87      0.87     25000
+weighted avg       0.87      0.87      0.87     25000
+
+
+========== CNN ERROR ANALYSIS ==========
+Loading original test reviews...
+Original reviews: 25000
+Encoded test labels: 25000
+Model predictions: 25000
+Model probabilities: 25000
+Review counts and labels match successfully!
+Verifying encoded review alignment...
+All original and encoded test reviews match!
+
+========== MISCLASSIFICATION SUMMARY ==========
+Total test reviews: 25000
+Correct predictions: 21663
+Incorrect predictions: 3337
+False positives: 1449
+False negatives: 1888
+Overall error rate: 13.35%
+
+========== TRUNCATION ERROR ANALYSIS ==========
+
+Untruncated reviews:
+Total reviews: 17626
+Incorrect predictions: 2034
+Error rate: 11.54%
+Accuracy: 88.46%
+
+Truncated reviews:
+Total reviews: 7374
+Incorrect predictions: 1303
+Error rate: 17.67%
+Accuracy: 82.33%
+
+========== REVIEW LENGTH COMPARISON ==========
+Mean length of correctly classified reviews: 230.54
+Mean length of incorrectly classified reviews: 277.47
+
+Misclassified reviews exported to: results\cnn_misclassified_reviews.csv
+
+Selected error examples saved to: results\cnn_error_examples.txt
+
+CNN error analysis completed successfully!

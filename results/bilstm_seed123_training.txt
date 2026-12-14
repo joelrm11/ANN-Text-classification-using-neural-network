@@ -1,0 +1,33 @@
+Using device: cuda
+
+Loading fair experiment dataset...
+Training reviews: 20000
+Validation reviews: 5000
+Sequence length: 256
+
+BiLSTM with Attention created successfully!
+Total parameters: 2236034
+
+Starting fair BiLSTM training...
+
+Epoch [1/15] Train Loss: 0.4662 Train Accuracy: 0.7720 Validation Loss: 0.3620 Validation Accuracy: 0.8442 Time: 0.18 min
+  Best model saved!
+Epoch [2/15] Train Loss: 0.2762 Train Accuracy: 0.8879 Validation Loss: 0.3473 Validation Accuracy: 0.8626 Time: 0.17 min
+  Best model saved!
+Epoch [3/15] Train Loss: 0.1874 Train Accuracy: 0.9294 Validation Loss: 0.3615 Validation Accuracy: 0.8660 Time: 0.17 min
+  Best model saved!
+Epoch [4/15] Train Loss: 0.1178 Train Accuracy: 0.9577 Validation Loss: 0.3791 Validation Accuracy: 0.8706 Time: 0.17 min
+  Best model saved!
+Epoch [5/15] Train Loss: 0.0619 Train Accuracy: 0.9810 Validation Loss: 0.4215 Validation Accuracy: 0.8640 Time: 0.17 min
+  No improvement: 1/3
+Epoch [6/15] Train Loss: 0.0283 Train Accuracy: 0.9921 Validation Loss: 0.5674 Validation Accuracy: 0.8664 Time: 0.17 min
+  No improvement: 2/3
+Epoch [7/15] Train Loss: 0.0170 Train Accuracy: 0.9948 Validation Loss: 0.7311 Validation Accuracy: 0.8654 Time: 0.17 min
+  No improvement: 3/3
+
+Early stopping triggered.
+
+BiLSTM training completed!
+Best validation accuracy: 0.8706
+Total training time: 1.21 minutes
+Best model saved to: data\fair_experiment\bilstm_seed123_best.pth
